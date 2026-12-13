@@ -1,0 +1,14 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.57.3
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+requests>=2.32,<3
+numpy>=1.26,<2.5
+Pillow>=10.4,<13
+pydantic>=2.10,<3
+onnxruntime>=1.21,<2
+opencv-python>=4.10,<5.1
+av==17.1.0
+rapidocr_onnxruntime==1.4.4

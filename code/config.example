@@ -1,0 +1,3 @@
+# Optional shell environment variables. No credentials required.
+CAMPAIGN_MODELS=.work/models
+CAMPAIGN_CPU=0
